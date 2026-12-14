@@ -1,0 +1,8 @@
+Ambiance sonore personnalisée
+=============================
+Déposez ici un enregistrement d'ambiance de match nommé :
+  ambiance.mp3   (ou ambiance.ogg / ambiance.m4a)
+
+Il sera joué en boucle à la place de la foule synthétisée.
+Utilisez un son dont vous avez les droits (ex. sons libres CC0 de freesound.org,
+recherche "football crowd" ou "stadium ambience").
